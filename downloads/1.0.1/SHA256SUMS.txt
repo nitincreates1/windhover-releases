@@ -1,0 +1,2 @@
+543f3c506fe6a1cee4bd0015e3dd61978859f3e312a9488026e497071b834eac  Windhover-Setup.exe
+b82cffe54e01c0948c6527184acedf1e1ee3a0680cda5ebbf1471746ac98cbb5  Windhover-portable.zip
